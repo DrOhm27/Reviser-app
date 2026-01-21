@@ -1,0 +1,32 @@
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser_App.Form1.resources
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.csproj.GenerateResource.cache
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.AssemblyInfoInputs.cache
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.AssemblyInfo.cs
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.csproj.CoreCompileInputs.cache
+C:\Users\EM\source\repos\Reviser App\bin\Debug\net7.0-windows\Reviser App.exe
+C:\Users\EM\source\repos\Reviser App\bin\Debug\net7.0-windows\Reviser App.deps.json
+C:\Users\EM\source\repos\Reviser App\bin\Debug\net7.0-windows\Reviser App.runtimeconfig.json
+C:\Users\EM\source\repos\Reviser App\bin\Debug\net7.0-windows\Reviser App.dll
+C:\Users\EM\source\repos\Reviser App\bin\Debug\net7.0-windows\Reviser App.pdb
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.dll
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\refint\Reviser App.dll
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.pdb
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\Reviser App.genruntimeconfig.cache
+C:\Users\EM\source\repos\Reviser App\obj\Debug\net7.0-windows\ref\Reviser App.dll
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\bin\Debug\net7.0-windows\Reviser App.exe
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\bin\Debug\net7.0-windows\Reviser App.deps.json
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\bin\Debug\net7.0-windows\Reviser App.runtimeconfig.json
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\bin\Debug\net7.0-windows\Reviser App.dll
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\bin\Debug\net7.0-windows\Reviser App.pdb
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser_App.Form1.resources
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.csproj.GenerateResource.cache
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.GeneratedMSBuildEditorConfig.editorconfig
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.AssemblyInfoInputs.cache
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.AssemblyInfo.cs
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.csproj.CoreCompileInputs.cache
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.dll
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\refint\Reviser App.dll
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.pdb
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\Reviser App.genruntimeconfig.cache
+G:\HARD DISK MUHAMED MUJANOVIC\Projects\Reviser app (quick app)\Reviser App\obj\Debug\net7.0-windows\ref\Reviser App.dll
